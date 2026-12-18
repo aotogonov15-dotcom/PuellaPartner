@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640">
+  <defs>
+    <linearGradient id="sky" x2="0.13" y2="1">
+      <stop stop-color="#272551"/><stop offset=".39" stop-color="#68588e"/>
+      <stop offset=".71" stop-color="#ed929b"/><stop offset="1" stop-color="#ffc398"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ffd8b5" stop-opacity=".94"/><stop offset="1" stop-color="#ffc8ae" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x2=".25" y2="1">
+      <stop stop-color="#594674"/><stop offset="1" stop-color="#251e47"/>
+    </linearGradient>
+    <linearGradient id="clouds" x2=".2" y2="1">
+      <stop stop-color="#fff2d8"/><stop offset=".23" stop-color="#ffc4c2"/>
+      <stop offset=".78" stop-color="#c993bb"/><stop offset="1" stop-color="#9c75a6"/>
+    </linearGradient>
+    <linearGradient id="fur" x2=".42" y2="1">
+      <stop stop-color="#fffdf1"/><stop offset=".68" stop-color="#fff3e7"/>
+      <stop offset="1" stop-color="#efd2dd"/>
+    </linearGradient>
+    <linearGradient id="silk" x2="0" y2="1">
+      <stop stop-color="#fa8596"/><stop offset="1" stop-color="#bf4774"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".15" y2="1">
+      <stop stop-color="#ffffd9"/><stop offset="1" stop-color="#ffbc4f"/>
+    </linearGradient>
+    <path id="spark" d="M0-19 Q2-2 13 0 Q2 2 0 19 Q-2 2-13 0 Q-2-2 0-19" fill="#ffe6ac"/>
+    <g id="dust" fill="#fff9db">
+      <circle r="2.1"/><circle cx="58" cy="54" r="1.2"/><circle cx="114" cy="-32" r="1.6"/>
+      <circle cx="-54" cy="21" r="1.6"/><circle cx="153" cy="19" r="2.4"/><circle cx="17" cy="72" r="2.6"/>
+      <circle cx="194" cy="-23" r="1.1"/><circle cx="92" cy="2" r="1.4"/>
+    </g>
+  </defs>
+  <g id="skyline">
+  <path fill="url(#sky)" d="M0 0H800V640H0Z"/>
+  <ellipse fill="url(#haze)" cx="345" cy="502" rx="543" ry="295"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#dust" x="46" y="24"/><use xlink:href="#dust" x="319" y="51"/>
+    <use xlink:href="#dust" x="578" y="28"/><use xlink:href="#dust" x="-32" y="201"/>
+    <use xlink:href="#dust" x="184" y="174"/><use xlink:href="#dust" x="485" y="161"/>
+    <use xlink:href="#dust" x="680" y="210"/><use xlink:href="#dust" x="584" y="308"/>
+    <use xlink:href="#spark" x="142" y="117"/><use xlink:href="#spark" x="532" y="54"/>
+    <use xlink:href="#spark" transform="translate(263 255) scale(.66)"/>
+    <use xlink:href="#spark" transform="translate(686 225) scale(.56)"/>
+    <use xlink:href="#spark" transform="translate(540 309) scale(.72)"/>
+    <use xlink:href="#spark" transform="translate(270 56) scale(.4)"/>
+    <use xlink:href="#spark" transform="translate(90 327) scale(.4)"/>
+  </g>
+  <path fill="#ffe7c6" d="M634 80 A45 45 0 1 0 693 139 A51 51 0 0 1 634 80"/>
+  <path fill="#ffd6c8" fill-opacity=".64" d="M0 287 Q81 254 158 296 Q206 294 249 318 L0 305Z
+    M552 269 Q636 227 728 245 Q762 226 800 221 L800 263Z M80 341 Q163 326 255 346Z"/>
+  <path fill="#b07999" d="M0 388 L98 363 119 367 180 351 310 406 399 392 477 414 587 378 607 378 751 318 800 330V570H0Z"/>
+  <path fill="#7e608d" d="M0 369 Q143 494 399 425 T800 332V540H0Z"/>
+  <path fill="url(#hill)" d="M0 402H34V385H68V426H102V403H127V391H131V405H142V435H155V420H174V461H206V444H231V472H505V450H565V421H592V409H625V431H650V373H680V423H703V392H737V405H768V369H800V580H0Z"/>
+  <path fill="#ffdb94" d="M42 405h8v6h-8z M56 405h6v6h-6z M111 419h7v5h-7z M131 425h5v6h-5z M162 433h6v9h-6z
+    M575 431h10v5h-10z M604 415h5v11h-5z M657 379h6v7h-6z M669 392h5v7h-5z M657 405h6v7h-6z M719 411h10v7h-10z M782 377h7v9h-7z"/>
+  <path fill="url(#clouds)" d="M0 427 Q79 420 112 476 Q149 466 167 485 Q218 458 266 495
+    C293 465 380 462 412 495 Q469 456 535 475 Q578 428 647 464 Q712 406 800 439V640H0Z"/>
+  </g>
+  <g id="rabbit">
+  <ellipse cx="394" cy="508" rx="146" ry="21" fill="#a26495" fill-opacity=".42"/>
+  <!-- A windblown scarf and the rabbit's tail -->
+  <g stroke="#633f68" stroke-width="4.5" stroke-linejoin="round">
+    <path fill="url(#silk)" d="M343 365 C230 423 235 326 127 381 L175 390 156 422 C228 391 243 466 350 398Z"/>
+    <path stroke="#ffcbab" stroke-width="6" fill="none" d="M202 365 L217 414 M217 367 L233 418"/>
+    <circle fill="url(#fur)" cx="301" cy="456" r="36"/>
+    <path fill="url(#fur)" d="M316 415 Q328 366 387 352 Q461 337 484 411 C512 482 477 505 406 505 C329 505 287 480 316 415Z"/>
+    <path fill="url(#silk)" d="M316 349 Q389 385 474 343 Q504 365 481 387 Q413 419 325 391 Q298 372 316 349Z"/>
+    <!-- Ears and cheeks share a single outline. -->
+    <path fill="url(#fur)" d="M337 211 C312 171 286 78 325 82 Q360 85 382 198 Q405 194 425 198
+      C435 131 489 53 502 109 Q512 146 472 219 C544 257 542 342 470 362
+      Q402 384 327 358 C256 329 263 245 337 211Z"/>
+  </g>
+  <path fill="#f5a9b4" d="M349 198 Q309 103 331 111 Q348 118 367 195Z M441 198 Q478 106 486 126 Q490 145 459 207Z"/>
+  <g fill="#4b324f">
+    <ellipse cx="355" cy="289" rx="10" ry="15"/><ellipse cx="464" cy="289" rx="10" ry="15"/>
+  </g>
+  <g fill="white"><circle cx="352" cy="283" r="3.6"/><circle cx="461" cy="283" r="3.6"/></g>
+  <path d="M395 305 Q402 316 410 305 Q418 316 425 305" fill="none" stroke="#50344d" stroke-width="4.5" stroke-linecap="round"/>
+  <g fill="#ffb5ad"><ellipse cx="323" cy="310" rx="19" ry="9"/><ellipse cx="490" cy="309" rx="18" ry="9"/></g>
+  <g fill="url(#fur)" stroke="#633f68" stroke-width="4">
+    <ellipse transform="translate(352 486) rotate(-22)" rx="32" ry="29"/>
+    <ellipse transform="translate(457 486) rotate(23)" rx="32" ry="29"/>
+  </g>
+  <circle cx="419" cy="421" r="108" fill="url(#haze)"/>
+  <path d="M408 367 Q417 351 426 367 L444 394 478 400 Q492 404 482 417 L457 440
+    460 471 Q461 488 446 481 L416 468 384 481 Q368 487 372 469 L376 438 353 413
+    Q342 401 359 398 L391 394Z" stroke="#e69853" stroke-width="4" fill="url(#gold)"/>
+  <path fill="url(#fur)" stroke="#633f68" stroke-width="4" stroke-linecap="round"
+    d="M341 406 C361 380 397 418 373 436 Q360 447 337 437 M485 407 C467 384 437 421 454 437 Q465 447 486 432"/>
+  </g>
+  <g id="mist">
+  <path fill="url(#clouds)" d="M0 490 Q56 464 123 516 Q192 498 236 543 C292 520 319 536 352 564
+    Q410 523 465 554 Q507 513 578 530 Q622 495 679 504 Q729 458 800 483V640H0Z"/>
+  <path fill="#856498" d="M0 519 Q68 496 136 564 Q207 547 256 598 Q349 575 407 632 Q455 588 533 599
+    Q610 530 678 555 Q736 516 800 523V640H0Z"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#spark" x="207" y="461"/><use xlink:href="#spark" x="601" y="375"/>
+    <use xlink:href="#spark" x="537" y="524"/><use xlink:href="#spark" transform="translate(571 402) scale(.44)"/>
+    <use xlink:href="#spark" transform="translate(270 492) scale(.48)"/>
+    <use xlink:href="#dust" x="143" y="555"/><use xlink:href="#dust" x="610" y="566"/>
+  </g>
+  </g>
+</svg>
